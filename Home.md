@@ -16,3 +16,14 @@ I didn't have experience with SolrCloud at all, therefore I searched a loot for 
 * https://sitecore-community.github.io/docs/search/solr/Install-and-configure-SolrCloud/
 
 However, some of such articles contain confusing information which may lead to configuring SolrCloud incorrectly. 
+
+# Resulting infrastructure
+
+[[https://github.com/ivanbuzyka/Sitecore.SolrCloudConfiguration/blob/master/images/SolrCloud_infrastructure_http.jpg|alt=sitecore solrcloud]]
+
+## Explanation
+
+There are 3 Windows VMs with Windows Server 2016 Datacenter and Solr and Zookeper running on each as Windows service.
+Actually, general best practice is to run Zookeeper instances on separate machines. In my case, it was decided to run them together on every single VM. 
+
+//TBD
