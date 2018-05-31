@@ -1,6 +1,6 @@
 # Installing Zookeeper as a Windows service
 
-As I mentioned before, I used [NSSM] (https://nssm.cc/) tool for running both Zookeeper as well as SolrNode as windows services.
+As I mentioned before, I used [NSSM](https://nssm.cc/) tool for running both Zookeeper as well as SolrNode as windows services.
 
 ## Download and un-archive Zookeeper
 
