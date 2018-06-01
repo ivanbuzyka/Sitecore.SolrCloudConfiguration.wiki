@@ -30,7 +30,7 @@ Zookeeper can be found [here](https://zookeeper.apache.org/releases.html). I use
 
    `<path_to_nssm_distributive>\nssm.exe install`
    
-   Configure service in the window appeared. Run <path_to_zookeeper_root>\bin\zkServer.cmd file. See an example how to install service by NSSM in this [example of running standalone Solr service](https://www.norconex.com/how-to-run-solr5-as-a-service-on-windows/)
+   Configure service in the window appeared. Run `<path_to_zookeeper_root>\bin\zkServer.cmd` file. See an example how to install service by NSSM in this [example of running standalone Solr service](https://www.norconex.com/how-to-run-solr5-as-a-service-on-windows/)
 
    Don't forget to start your service running following command in CMD:
 
