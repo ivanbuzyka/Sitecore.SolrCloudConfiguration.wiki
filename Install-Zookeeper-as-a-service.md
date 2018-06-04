@@ -36,4 +36,10 @@ Zookeeper can be found [here](https://zookeeper.apache.org/releases.html). I use
 
    `net start <your_service_name>`
 
-6. Of course do steps above on all the VMs that you want to use as Zookeeper nodes
+6. Finally, if SolrCloud should be running with SSL turned on, ZooKeeper should have a property `urlScheme` set to `https`. For that run following command (for the simplicity sake I left in the command below the path to the Solr distributive, you should of course change that to your one):
+
+   ```
+   c:\solr\solr-6.6.2\server\scripts\cloud-scripts\zkcli -zkhost "10.1.0.9:2181,10.1.0.10:2181,10.1.0.11:2181" -cmd clusterprop -name urlScheme -val https
+   ```
+
+7. Of course do steps above on all the VMs that you want to use as Zookeeper nodes
