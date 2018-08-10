@@ -25,5 +25,3 @@ However, some of such articles contain confusing information which may lead to c
 
 There are 3 Windows VMs with Windows Server 2016 Datacenter and Solr and Zookeper running on each as Windows service.
 Actually, general best practice is to run Zookeeper instances on separate machines. In my case, it was decided to run them together on every single VM. 
-
-//TBD
